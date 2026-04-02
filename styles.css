@@ -1,0 +1,9 @@
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; padding:0; background:#f7fafc; color:#111827; }
+.container { max-width:900px; margin: 2rem auto; padding: 1rem; }
+.card { background: #fff; padding: 1rem; border-radius:8px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin-bottom:1rem; }
+header h1 { margin:0 0 0.5rem 0; }
+nav a{ margin-right:1rem; color:#2563eb; text-decoration:none; }
+.video-wrap { max-width:720px; margin:0 auto; }
+ul.days { columns: 3; -webkit-columns:3; -moz-columns:3; list-style:none; padding:0; }
+ul.days li { break-inside: avoid; margin-bottom:0.5rem; }
+@media(max-width:600px){ ul.days { columns:1; }}
